@@ -77,7 +77,9 @@ module tb_mux4_gate;
 endmodule
 ```
 # Simulated Output Gate Level Modelling
-______ Here Paste the Simulated output ___________
+<img width="1632" height="995" alt="Screenshot 2026-11-30 145937" src="https://github.com/user-attachments/assets/4d5c01bd-28bd-493f-aa01-13cba3135725" />
+
+<img width="1432" height="532" alt="Screenshot 2026-11-30 145950" src="https://github.com/user-attachments/assets/a923e7a8-6be1-4688-8e37-9a98f966ad9f" />
 
 4:1 MUX Data flow Modelling
 ```
@@ -121,7 +123,9 @@ module tb_mux4_dataflow;
 endmodule
 ```
 # Simulated Output Dataflow Modelling
-_______ Here Paste the Simulated output ___________
+<img width="1632" height="995" alt="Screenshot 2026-11-30 145937" src="https://github.com/user-attachments/assets/4d5c01bd-28bd-493f-aa01-13cba3135725" />
+
+<img width="1432" height="532" alt="Screenshot 2026-11-30 145950" src="https://github.com/user-attachments/assets/a923e7a8-6be1-4688-8e37-9a98f966ad9f" />
 
 4:1 MUX Behavioral Implementation
 ```
@@ -169,7 +173,9 @@ module tb_mux4_behavioral;
 endmodule
 ```
 # Simulated Output Behavioral Modelling
-_______ Here Paste the Simulated output ___________
+<img width="1632" height="995" alt="Screenshot 2026-11-30 145937" src="https://github.com/user-attachments/assets/4d5c01bd-28bd-493f-aa01-13cba3135725" />
+
+<img width="1432" height="532" alt="Screenshot 2026-11-30 145950" src="https://github.com/user-attachments/assets/a923e7a8-6be1-4688-8e37-9a98f966ad9f" />
 
 #4:1 MUX Structural Implementation
 ```
@@ -214,7 +220,9 @@ module mux4_to_1_tb;
 endmodule
 ```
 # Simulated Output Structural Modelling
-_______ Here Paste the Simulated output ___________
+<img width="1632" height="995" alt="Screenshot 2026-11-30 145937" src="https://github.com/user-attachments/assets/4d5c01bd-28bd-493f-aa01-13cba3135725" />
+
+<img width="1432" height="532" alt="Screenshot 2026-11-30 145950" src="https://github.com/user-attachments/assets/a923e7a8-6be1-4688-8e37-9a98f966ad9f" />
 
 # CONCLUSION
 In this experiment, a 4:1 Multiplexer was successfully designed and simulated using Verilog HDL across four different modeling styles: Gate-Level, Data Flow, Behavioral, and Structural.The simulation results verified the correct functionality of the MUX, with all implementations producing identical outputs for the given input conditions.
